@@ -1,78 +1,410 @@
+
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="डिजिटल कमाई अकादमी — ऑनलाइन कमाई, Adsterra और डिजिटल कौशल की मुफ्त हिंदी ट्रेनिंग।">
-<title>डिजिटल कमाई अकादमी | सीखें • समझें • आगे बढ़ें</title>
-<style>
-:root{--navy:#101d3a;--blue:#2457d6;--gold:#f4b942;--ink:#17233d;--muted:#667085;--bg:#f5f7fb;--white:#fff;--line:#e7ebf2}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Devanagari","Mangal",sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
-a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
-header{background:rgba(16,29,58,.97);color:white;position:sticky;top:0;z-index:10;box-shadow:0 5px 20px #0b173022}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}.brand{font-weight:800;font-size:18px;display:flex;align-items:center;gap:10px}.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--gold),#fff0c2);color:var(--navy);display:grid;place-items:center;font-weight:900}
-nav{display:flex;gap:22px;font-size:14px;color:#e6ebf7}nav a:hover{color:var(--gold)}.menu{display:none;background:none;color:white;border:1px solid #ffffff55;border-radius:8px;padding:7px 10px}
-.hero{background:radial-gradient(circle at 80% 20%,#3459a8 0,transparent 30%),linear-gradient(125deg,#101d3a,#1c3670);color:white;padding:82px 0 76px;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:center}.eyebrow{display:inline-block;color:#ffdb8a;background:#ffffff14;border:1px solid #ffffff30;border-radius:99px;padding:6px 13px;font-size:13px;font-weight:700}
-h1{font-size:clamp(34px,5vw,56px);line-height:1.16;margin:18px 0}.hero p{color:#d9e2f7;font-size:18px;max-width:620px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
-.btn{display:inline-flex;justify-content:center;align-items:center;padding:12px 19px;border-radius:11px;font-weight:750;border:1px solid transparent;cursor:pointer}.primary{background:var(--gold);color:#18233b}.secondary{border-color:#ffffff70;color:white;background:#ffffff0d}.btn:hover{transform:translateY(-1px)}
-.hero-card{background:#ffffff12;border:1px solid #ffffff30;border-radius:22px;padding:25px;backdrop-filter:blur(8px);box-shadow:0 20px 55px #0002}.hero-card h3{margin:0 0 12px}.hero-card li{margin:9px 0;color:#e7edfb}.stat{display:flex;gap:12px;align-items:center;margin-top:20px;padding-top:18px;border-top:1px solid #ffffff35}.stat strong{font-size:24px;color:var(--gold)}
-section{padding:68px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 35px}.section-head h2{font-size:clamp(27px,3vw,36px);margin:0 0 9px;color:var(--navy)}.section-head p{margin:0;color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:17px;padding:23px;box-shadow:0 8px 24px #1c2d4b08}.icon{width:46px;height:46px;border-radius:13px;background:#edf2ff;color:var(--blue);display:grid;place-items:center;font-size:23px;margin-bottom:13px}.card h3{margin:0 0 7px;color:var(--navy);font-size:19px}.card p{margin:0;color:var(--muted);font-size:15px}.tag{display:inline-block;font-size:12px;font-weight:800;color:#176b43;background:#e7f7ee;border-radius:99px;padding:4px 9px;margin-bottom:10px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{background:white;border:1px solid var(--line);border-radius:15px;padding:20px}.num{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:white;font-weight:800;margin-bottom:12px}
-.notice{background:#fff8e8;border:1px solid #f4d99a;border-radius:14px;padding:18px;color:#614719;font-size:14px}
-.cta{background:linear-gradient(120deg,#15264b,#254b9d);color:white;border-radius:22px;padding:36px;display:flex;align-items:center;justify-content:space-between;gap:24px}.cta p{color:#dce5fa;margin:6px 0 0}
-footer{background:#0d1730;color:#dce4f5;padding:35px 0 22px}.foot{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.foot small{color:#aebbd7}.foot a{color:#ffdb8a}
-@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}nav{display:none;position:absolute;top:65px;left:0;right:0;background:var(--navy);padding:18px 4%;flex-direction:column}.nav.open nav{display:flex}.menu{display:block}}
-@media(max-width:540px){.grid,.steps{grid-template-columns:1fr}.hero{padding:58px 0}.cta{display:block;padding:26px}.cta .btn{margin-top:18px}.brand{font-size:15px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Digital Earning Academy - डिजिटल स्किल्स, वेबसाइट, ऑनलाइन मार्केटिंग और ऑनलाइन कमाई सीखें।">
+  <meta name="theme-color" content="#101827">
+  <title>Digital Earning Academy | Learn & Grow</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fb;
+      color: #1d2939;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #101827;
+      color: white;
+      padding: 16px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #38d9a9;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #38d9a9;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #101827, #173d56);
+      color: white;
+      text-align: center;
+      padding: 85px 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 5vw, 48px);
+      margin-bottom: 15px;
+    }
+
+    .hero h1 span {
+      color: #38d9a9;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: 0 auto 25px;
+      color: #e0e7ef;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #38d9a9;
+      color: #101827;
+      padding: 12px 24px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 6px;
+    }
+
+    .btn:hover {
+      background: #20bd91;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 55px 20px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 30px;
+      margin-bottom: 12px;
+      color: #101827;
+    }
+
+    .section-intro {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 35px;
+      color: #667085;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 18px rgba(16, 24, 39, 0.07);
+      border: 1px solid #e8edf3;
+    }
+
+    .card h3 {
+      color: #126b59;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #667085;
+      font-size: 15px;
+    }
+
+    .number {
+      font-size: 30px;
+      margin-bottom: 8px;
+    }
+
+    .steps {
+      background: #eaf8f4;
+    }
+
+    .steps ol {
+      max-width: 750px;
+      margin: auto;
+      padding-left: 25px;
+    }
+
+    .steps li {
+      margin: 12px 0;
+    }
+
+    .ad-box {
+      background: white;
+      border: 2px dashed #b8c5d2;
+      border-radius: 12px;
+      padding: 28px;
+      text-align: center;
+      margin: 30px 0;
+      color: #667085;
+    }
+
+    .referral {
+      background: #101827;
+      color: white;
+      text-align: center;
+      border-radius: 14px;
+      padding: 35px 22px;
+    }
+
+    .referral h2 {
+      color: #38d9a9;
+      margin-bottom: 12px;
+    }
+
+    .notice {
+      background: #fff8e7;
+      border-left: 5px solid #e5a000;
+      padding: 20px;
+      border-radius: 6px;
+      margin-top: 25px;
+    }
+
+    footer {
+      background: #101827;
+      color: #d0d5dd;
+      text-align: center;
+      padding: 28px 15px;
+    }
+
+    footer a {
+      color: #38d9a9;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav {
+        width: 100%;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 5px 8px;
+      }
+
+      .hero {
+        padding: 60px 18px;
+      }
+
+      .container {
+        padding: 40px 16px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<header><div class="wrap nav" id="nav">
-  <a class="brand" href="#home"><span class="logo">दि</span><span>डिजिटल कमाई अकादमी</span></a>
-  <nav>
-    <a href="#courses">मुफ्त प्रशिक्षण</a><a href="#steps">शुरुआत कैसे करें</a><a href="#referral">Adsterra</a><a href="#about">हमारे बारे में</a>
-  </nav>
-  <button class="menu" onclick="document.getElementById('nav').classList.toggle('open')" aria-label="मेन्यू खोलें">मेन्यू ☰</button>
-</div></header>
-<main>
-<section class="hero" id="home"><div class="wrap hero-grid">
-  <div><span class="eyebrow">हिंदी में डिजिटल कौशल सीखें</span>
-    <h1>ऑनलाइन दुनिया को समझें,<br><span style="color:#ffd77d">कौशल के साथ आगे बढ़ें।</span></h1>
-    <p>ऑनलाइन कमाई, वेबसाइट और डिजिटल विज्ञापन के बारे में सरल हिंदी में सीखें। शुरुआत मुफ्त पाठों से करें और अपनी गति से आगे बढ़ें।</p>
-    <div class="actions"><a class="btn primary" href="#courses">मुफ्त पाठ देखें</a><a class="btn secondary" href="#steps">शुरुआत कैसे करें?</a></div>
-  </div>
-  <div class="hero-card"><h3>यहाँ आप क्या सीखेंगे?</h3><ul><li>ऑनलाइन कमाई के मॉडल की समझ</li><li>Adsterra Publisher अकाउंट की जानकारी</li><li>Smartlink और ट्रैफिक के सुरक्षित तरीके</li><li>वेबसाइट और डिजिटल मार्केटिंग की बुनियाद</li></ul><div class="stat"><strong>०₹</strong><span>मुफ्त शुरुआती पाठ<br><small style="color:#d9e2f7">किसी कमाई की गारंटी नहीं</small></span></div></div>
-</div></section>
 
-<section id="courses"><div class="wrap"><div class="section-head"><h2>मुफ्त प्रशिक्षण</h2><p>बुनियादी बातें समझें। हर पाठ को अपनी सुविधा से पढ़ें और लागू करने से पहले नियम जाँचें।</p></div>
-<div class="grid">
-  <article class="card"><span class="tag">शुरुआती पाठ</span><div class="icon">📘</div><h3>ऑनलाइन कमाई की बुनियाद</h3><p>विज्ञापन, एफिलिएट, डिजिटल सेवाएँ और कंटेंट आधारित कमाई के अंतर को समझें।</p></article>
-  <article class="card"><span class="tag">Adsterra</span><div class="icon">📣</div><h3>Publisher अकाउंट कैसे बनाएँ</h3><p>Publisher और Advertiser का अंतर, रजिस्ट्रेशन और अकाउंट सुरक्षा की जानकारी।</p></article>
-  <article class="card"><span class="tag">Smartlink</span><div class="icon">🔗</div><h3>Smartlink की जानकारी</h3><p>Smartlink कैसे काम करता है, ट्रैफिक की गुणवत्ता और प्लेटफॉर्म नियम क्यों जरूरी हैं।</p></article>
-  <article class="card"><span class="tag">वेबसाइट</span><div class="icon">🌐</div><h3>अपनी वेबसाइट की शुरुआत</h3><p>डोमेन, होस्टिंग, मुफ्त प्लेटफॉर्म और वेबसाइट के जरूरी पेज समझें।</p></article>
-  <article class="card"><span class="tag">ट्रैफिक</span><div class="icon">📈</div><h3>ऑर्गेनिक ट्रैफिक लाना</h3><p>उपयोगी कंटेंट, सर्च और सोशल मीडिया से वास्तविक दर्शक बनाने के तरीके।</p></article>
-  <article class="card"><span class="tag">सुरक्षा</span><div class="icon">🛡️</div><h3>धोखाधड़ी से बचाव</h3><p>फर्जी क्लिक, बॉट, स्पैम, झूठे कमाई दावों और संदिग्ध भुगतान माँगने वालों से बचें।</p></article>
-</div></div></section>
+  <header>
+    <div class="logo">Digital Earning Academy</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#lessons">Learn</a>
+      <a href="#steps">How It Works</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
 
-<section id="steps" style="background:#eef2f9"><div class="wrap"><div class="section-head"><h2>शुरुआत कैसे करें?</h2><p>सीखने से लेकर अपनी प्रगति जाँचने तक, चार सरल कदम।</p></div>
-<div class="steps">
-  <div class="step"><div class="num">1</div><h3>सीखें</h3><p>मुफ्त पाठ पढ़ें और जरूरी शब्दों को समझें।</p></div>
-  <div class="step"><div class="num">2</div><h3>जाँचें</h3><p>किसी भी प्लेटफॉर्म की आधिकारिक शर्तें और भुगतान नियम पढ़ें।</p></div>
-  <div class="step"><div class="num">3</div><h3>शुरू करें</h3><p>अपनी क्षमता और नियमों के अनुसार छोटा, सुरक्षित प्रयोग करें।</p></div>
-  <div class="step"><div class="num">4</div><h3>सुधारें</h3><p>वास्तविक आँकड़े देखें और जो काम करे उसी पर ध्यान दें।</p></div>
-</div></div></section>
+  <section class="hero" id="home">
+    <h1>Learn Digital Skills.<br><span>Build Your Future.</span></h1>
+    <p>
+      इंटरनेट की दुनिया में डिजिटल स्किल्स सीखें।
+      वेबसाइट बनाना, डिजिटल मार्केटिंग और ऑनलाइन कमाई के तरीकों को
+      आसान भाषा में समझें।
+    </p>
+    <a href="#lessons" class="btn">Start Learning</a>
+    <a href="#about" class="btn">Explore Academy</a>
+  </section>
 
-<section id="referral"><div class="wrap"><div class="section-head"><h2>Adsterra से जुड़ें</h2><p>Adsterra एक विज्ञापन नेटवर्क है। Publisher के रूप में आवेदन करने से पहले इसकी मौजूदा शर्तें और नीतियाँ पढ़ें।</p></div>
-<div class="card" style="max-width:780px;margin:auto">
-  <h3>Adsterra Publisher पंजीकरण</h3><p style="margin:8px 0 18px">यदि आप हमारी रेफरल जानकारी के माध्यम से जुड़ना चाहते हैं, तो नीचे दिए लिंक से आधिकारिक पंजीकरण पेज खोलें। स्वीकृति और कमाई Adsterra के नियमों तथा वास्तविक ट्रैफिक पर निर्भर करती है।</p>
-  <a class="btn primary" href="https://beta.publishers.adsterra.com/referral/MqPDwPi1U8" target="_blank" rel="noopener noreferrer">Adsterra पर जाएँ ↗</a>
-  <p style="font-size:13px;margin-top:16px;color:#667085">रेफरल लिंक से जुड़ना आपकी स्वीकृति या कमाई की गारंटी नहीं देता। रेफरल कमीशन की दर और पात्रता Adsterra की वर्तमान आधिकारिक शर्तों से सत्यापित करें।</p>
-</div></div></section>
+  <section class="container" id="lessons">
+    <h2 class="section-title">Free Learning Center</h2>
+    <p class="section-intro">
+      शुरुआत करने वालों के लिए आसान और उपयोगी डिजिटल शिक्षा।
+      हर विषय को समझकर धीरे-धीरे आगे बढ़ें।
+    </p>
 
-<section id="about"><div class="wrap"><div class="cta"><div><h2 style="margin:0">सीखना आज से शुरू करें</h2><p>सही जानकारी, धैर्य और उपयोगी डिजिटल कौशल के साथ आगे बढ़ें।</p></div><a class="btn primary" href="#courses">मुफ्त पाठ देखें</a></div>
-<div class="notice" style="margin-top:22px"><strong>महत्वपूर्ण सूचना:</strong> यह एक शैक्षणिक वेबसाइट है, निवेश योजना या नौकरी का प्रस्ताव नहीं। यहाँ बताई गई किसी भी विधि से निश्चित दैनिक या मासिक आय का वादा नहीं किया जाता। परिणाम आपके कौशल, दर्शकों, ट्रैफिक, देश, विज्ञापन दरों और संबंधित प्लेटफॉर्म की नीतियों पर निर्भर करते हैं। किसी को फर्जी क्लिक, बॉट, स्पैम या भ्रामक प्रचार के लिए प्रोत्साहित न करें।</div>
-</div></section>
-</main>
-<footer><div class="wrap foot"><div><strong>डिजिटल कमाई अकादमी</strong><br><small>सीखें • समझें • आगे बढ़ें</small></div><div><small>संपर्क ईमेल और सोशल लिंक प्रकाशित करने से पहले यहाँ जोड़ें।</small></div><div><small>© 2026 डिजिटल कमाई अकादमी</small></div></div></footer>
-</body></html>
+    <div class="cards">
+
+      <div class="card">
+        <div class="number">🌐</div>
+        <h3>1. Online Earning Basics</h3>
+        <p>
+          ऑनलाइन कमाई क्या है, इसके अलग-अलग तरीके क्या हैं
+          और शुरुआत करने के लिए किन डिजिटल स्किल्स की जरूरत होती है।
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="number">📊</div>
+        <h3>2. Ad Network Introduction</h3>
+        <p>
+          Adsterra जैसे advertising networks कैसे काम करते हैं,
+          publisher account क्या होता है और विज्ञापन से कमाई कैसे होती है।
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="number">🔗</div>
+        <h3>3. Smartlink Basics</h3>
+        <p>
+          Smartlink की सामान्य जानकारी, tracking और traffic की भूमिका
+          समझें। हमेशा network की policies का पालन करें।
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="number">💻</div>
+        <h3>4. Create Your Website</h3>
+        <p>
+          GitHub Pages के माध्यम से एक साधारण वेबसाइट बनाना,
+          HTML की शुरुआत और वेबसाइट को ऑनलाइन प्रकाशित करना सीखें।
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="number">📱</div>
+        <h3>5. Organic Traffic</h3>
+        <p>
+          उपयोगी content, SEO, social media और audience building
+          के जरिए वास्तविक visitors तक पहुंचना सीखें।
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="number">🛡️</div>
+        <h3>6. Online Safety</h3>
+        <p>
+          Fake earning schemes, phishing, spam और गलत online practices
+          से बचने के तरीके जानें।
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="steps" id="steps">
+    <div class="container">
+      <h2 class="section-title">How to Get Started</h2>
+      <p class="section-intro">
+        डिजिटल दुनिया में शुरुआत करने के लिए इन आसान चरणों को अपनाएं।
+      </p>
+
+      <ol>
+        <li>सबसे पहले एक डिजिटल स्किल चुनें।</li>
+        <li>उससे संबंधित मुफ्त lessons और tutorials पढ़ें।</li>
+        <li>अपनी वेबसाइट या portfolio बनाना सीखें।</li>
+        <li>उपयोगी और original content तैयार करें।</li>
+        <li>SEO और social media के जरिए वास्तविक audience बनाएं।</li>
+        <li>किसी advertising network से जुड़ने से पहले उसकी policies पढ़ें।</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="referral">
+      <h2>Explore Adsterra</h2>
+      <p>
+        Advertising और publisher platform के बारे में अधिक जानकारी
+        प्राप्त करने के लिए नीचे दिए गए referral link पर जाएं।
+      </p>
+      <a
+        class="btn"
+        href="https://beta.publishers.adsterra.com/referral/MqPDwPi1U8"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Visit Adsterra
+      </a>
+      <p style="font-size:12px; margin-top:15px; color:#d0d5dd;">
+        यह एक referral link है। इसके माध्यम से registration करने पर
+        वेबसाइट संचालक को referral benefit मिल सकता है।
+      </p>
+    </div>
+
+    <div class="ad-box">
+      <h3>Advertisement Space</h3>
+      <p>
+        यह स्थान भविष्य में approved advertisement code लगाने के लिए है।
+      </p>
+      <p>अभी यहां कोई विज्ञापन सक्रिय नहीं है।</p>
+    </div>
+  </section>
+
+  <section class="container" id="about">
+    <h2 class="section-title">About Our Academy</h2>
+    <p class="section-intro">
+      Digital Earning Academy का उद्देश्य लोगों को डिजिटल शिक्षा,
+      वेबसाइट निर्माण और ऑनलाइन प्लेटफॉर्म की जानकारी देना है।
+      हमारा प्रयास है कि शुरुआती लोग भी सरल भाषा में सीख सकें।
+    </p>
+
+    <div class="notice">
+      <h3>Important Disclaimer</h3>
+      <p>
+        इस वेबसाइट पर दी गई जानकारी केवल शैक्षणिक उद्देश्य के लिए है।
+        ऑनलाइन कमाई की कोई निश्चित या गारंटीड आय नहीं होती।
+        परिणाम आपकी skills, मेहनत, audience, platform policies और
+        अन्य परिस्थितियों पर निर्भर करते हैं।
+      </p>
+      <p>
+        Fake clicks, bots, misleading traffic, spam या किसी भी
+        advertising policy के उल्लंघन से बचें।
+      </p>
+    </div>
+
+    <div class="card" style="margin-top:22px;">
+      <h3>Privacy Information</h3>
+      <p>
+        यह वेबसाइट अभी कोई registration form या payment information
+        collect नहीं करती। बाहरी वेबसाइटों पर जाने पर उनकी अपनी
+        privacy policy लागू होगी।
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>Digital Earning Academy</strong></p>
+    <p>Learn Today. Grow Tomorrow.</p>
+    <p style="margin-top:10px;">
+      © 2026 Digital Earning Academy. All Rights Reserved.
+    </p>
+    <p style="margin-top:10px;">
+      <a href="#home">Home</a>
+      <a href="#lessons">Lessons</a>
+      <a href="#about">About</a>
+    </p>
+  </footer>
+
+</body>
+</html>
